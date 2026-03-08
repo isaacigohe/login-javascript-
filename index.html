@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<div class="container">
+        <h1>Welcome to Targus</h1>
+        <p>Required Details</p>
+
+        <!-- Section 1: Form for User Input -->
+        <section id="input-section">
+            <h2>Tell me about yourself!</h2>
+            <form id="userForm">
+                <label for="name">What is your name?</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+                
+                <br><br>
+
+                <label for="age">How old are you?</label>
+                <input type="number" id="age" placeholder="Enter your age" required>
+                
+                <br><br>
+
+                <button type="submit">Submit My Info</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- Section 2: Personalized Greeting -->
+        <section id="greeting-section">
+            <h2 id="greeting">Hi there!</h2>
+            <p id="ageinmonths"></p>
+        </section>
+
+        <!-- Section 3: Adult Content Section -->
+        <section id="age-check-section">
+            <p id="adultmessage"></p>
+        </section>
+
+        <hr>
+
+        <!-- Section 4: Motivational Quote Section -->
+        <section id="quote-section">
+            <h3>Some Motivation for You:</h3>
+            <div id="quotes">
+                <!-- Quotes will be added here by JavaScript loop -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Linking my JavaScript file at the bottom so the HTML loads first -->
+    <script src="script.js"></script>  
+</body>
+</html>
+
+
